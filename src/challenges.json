@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "date": "2026-04-10",
+    "category": "Visual",
+    "title": "The Vanishing Square",
+    "problem_statement": "Cut an 8×8 chessboard (area = 64 sq units) into exactly four pieces and rearrange them into a 5×13 rectangle (area = 65 sq units). Where did the extra square come from? Carefully sketch both shapes with labeled side lengths, then prove whether this rearrangement is geometrically possible or a cleverly disguised illusion.",
+    "hint": "Lay a ruler along the diagonal of the rearranged rectangle. Is that line actually perfectly straight — or is there a subtle gap hidden in plain sight?",
+    "varsity_constraint": "The numbers 5, 8, and 13 are consecutive Fibonacci numbers. Using the Cassini Identity — F(n−1)·F(n+1) − F(n)² = (−1)ⁿ — prove that any rearrangement from an F(n)×F(n) square into an F(n−1)×F(n+1) rectangle always produces an apparent area discrepancy of exactly ±1. Why does the sign alternate?"
+  },
+  {
+    "id": 2,
+    "date": "2026-04-11",
+    "category": "Number",
+    "title": "The Locker Paradox",
+    "problem_statement": "A school has 1,000 lockers (all closed) and 1,000 students. Student 1 opens every locker. Student 2 closes every 2nd locker. Student 3 toggles every 3rd locker. This continues through all 1,000 students. Which lockers are open at the end, and how many are there? Identify the exact pattern and prove your answer — don't just list them.",
+    "hint": "Ask: how many students touch locker #N? What property of N determines whether that count is odd (open) or even (closed)?",
+    "varsity_constraint": "Generalize: for N lockers and N students, write a closed-form expression for the exact count of open lockers and prove the open lockers are precisely the perfect squares. Extension: if all lockers start OPEN instead of closed, how does the answer change? Prove it."
+  },
+  {
+    "id": 3,
+    "date": "2026-04-12",
+    "category": "Strategy",
+    "title": "The Midnight Bridge",
+    "problem_statement": "Four athletes must cross a rope bridge at night. They have exactly ONE torch, the bridge holds only 2 people at a time, and two people together travel at the slower person's pace. Crossing times: Aaliya = 1 min, Blake = 2 min, Casey = 5 min, Drew = 10 min. The bridge collapses in 17 minutes. Find a crossing order that gets everyone across in time and show all crossings with running totals.",
+    "hint": "Should the fastest person always escort the slowest back — or is there a smarter pairing strategy that avoids wasting the fastest person's time?",
+    "varsity_constraint": "Prove your 17-minute solution is optimal — no strategy can beat it. Then derive a general algorithm: given n people with sorted crossing times t₁ ≤ t₂ ≤ … ≤ tₙ, produce a decision rule for the minimum total crossing time. Test your algorithm on 5 people with times: 1, 3, 6, 8, 12 minutes."
+  }
+]
